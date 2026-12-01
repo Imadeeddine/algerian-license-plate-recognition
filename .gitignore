@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+
+/algerian_dataset/
+/algerian_dataset.zip
+/data/database.json
+/outputs/
+/test_algerian_cars.mp4
+/best (1).pt
+
+.venv/
+venv/
+.env
